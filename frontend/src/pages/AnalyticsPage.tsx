@@ -6,7 +6,7 @@ import { statsApi } from '../services/api';
 
 export default function AnalyticsPage() {
   // Fetch analytics data
-  const { data: stats } = useQuery({
+  const { data: stats, isLoading: isStatsLoading, isError: isStatsError, refetch: refetchStats } = useQuery({
     queryKey: ['analytics-stats'],
     queryFn: statsApi.getOverview,
     retry: 1
@@ -164,11 +164,25 @@ export default function AnalyticsPage() {
             </div>
           )}
 
-          {!stats?.data && (
+          {isStatsError && (
+            <div className="text-center py-12">
+              <BarChart3 className="h-12 w-12 text-red-400 mx-auto mb-4" />
+              <p className="text-red-600">Unable to load analytics data.</p>
+              <p className="text-sm text-gray-500 mt-2">Check that the backend service is running and try again.</p>
+              <button
+                type="button"
+                onClick={() => refetchStats()}
+                className="mt-4 px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700"
+              >
+                Retry
+              </button>
+            </div>
+          )}
+
+          {!isStatsLoading && !isStatsError && !stats?.data && (
             <div className="text-center py-12">
               <BarChart3 className="h-12 w-12 text-gray-400 mx-auto mb-4" />
-              <p className="text-gray-600">Loading analytics data...</p>
-              <div className="loading-spinner mx-auto mt-4"></div>
+              <p className="text-gray-600">No analytics data available.</p>
             </div>
           )}
         </motion.div>
