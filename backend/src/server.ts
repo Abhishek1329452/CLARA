@@ -30,12 +30,13 @@ import streamlinedReports from './routes/streamlinedReports.js';
 // Load environment variables
 dotenv.config();
 
+const frontendUrl = process.env.FRONTEND_URL?.replace(/\/+$/, '');
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server, {
   cors: {
     origin: process.env.NODE_ENV === 'production'
-      ? process.env.FRONTEND_URL
+      ? frontendUrl
       : ["http://localhost:5173", "http://localhost:5174"],
     methods: ["GET", "POST"]
   }
@@ -55,7 +56,7 @@ app.use(helmet({
 }));
 app.use(cors({
   origin: process.env.NODE_ENV === 'production'
-    ? process.env.FRONTEND_URL
+    ? frontendUrl
     : ["http://localhost:5173", "http://localhost:5174", "http://localhost:5175"],
   credentials: true
 }));
