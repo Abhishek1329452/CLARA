@@ -1,0 +1,43 @@
+PATIENT: Jane Doe
+AGE: 45 years old
+GENDER: Female
+DOB: 01/15/1979
+
+PRIMARY DIAGNOSIS: Breast Carcinoma, Stage II
+
+PERFORMANCE STATUS: ECOG 0, Karnofsky 90%
+
+LABORATORY RESULTS:
+- Complete Blood Count: Normal
+- Hemoglobin: 12.5 g/dL (Normal: 12.0-16.0)
+- White Blood Cell Count: 6,200/μL (Normal: 4,500-11,000)
+- Platelet Count: 285,000/μL (Normal: 150,000-450,000)
+
+BIOMARKERS:
+- HER2: POSITIVE (3+ by IHC)
+- Estrogen Receptor: POSITIVE (85%)
+- Progesterone Receptor: POSITIVE (70%)
+- Ki-67: 25%
+
+CURRENT MEDICATIONS:
+- Trastuzumab 6mg/kg IV every 3 weeks
+- Anastrozole 1mg daily
+- Multivitamin daily
+
+MEDICAL HISTORY:
+- No significant past medical history
+- No known allergies
+- Family history: Mother with breast cancer at age 52
+
+IMAGING:
+- Mammogram: BI-RADS 4 lesion in left breast
+- MRI: 2.1 cm enhancing mass, no distant metastases
+
+TREATMENT PLAN:
+Continue current HER2-targeted therapy with hormone therapy.
+Regular monitoring with tumor markers every 3 months.
+
+CLINICAL NOTES:
+Patient is responding well to current treatment regimen.
+Performance status remains excellent.
+Consider clinical trial opportunities for HER2-positive breast cancer.

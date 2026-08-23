@@ -1,0 +1,53 @@
+
+MEDICAL REPORT - PATIENT 001
+============================
+
+PATIENT INFORMATION:
+Name: Sarah Johnson
+Age: 45
+Gender: Female
+DOB: 03/15/1979
+MRN: MR-2024-001
+
+PRIMARY DIAGNOSIS:
+Invasive Ductal Carcinoma, Left Breast
+Stage IIIA (T2N1M0)
+Grade 2/3
+
+PATHOLOGY REPORT:
+Tumor Size: 3.2 cm
+Histologic Type: Invasive ductal carcinoma
+Margins: Negative
+Lymphovascular Invasion: Present
+
+IMMUNOHISTOCHEMISTRY:
+Estrogen Receptor (ER): Positive (85%)
+Progesterone Receptor (PR): Positive (70%)
+HER2/neu: Negative (1+)
+Ki-67 Proliferation Index: 25%
+
+MOLECULAR TESTING:
+BRCA1/BRCA2: Negative
+PIK3CA Mutation: Wild type
+TP53 Mutation: Wild type
+
+LABORATORY VALUES:
+Hemoglobin: 11.8 g/dL (Low) [Normal: 12.0-15.5]
+White Blood Cell Count: 6,500/μL [Normal: 4,500-11,000]
+Platelet Count: 285,000/μL [Normal: 150,000-450,000]
+CEA: 4.2 ng/mL (Elevated) [Normal: <3.0]
+CA 15-3: 28 U/mL (Normal) [Normal: <30]
+
+PERFORMANCE STATUS:
+ECOG Performance Status: 1
+Karnofsky Performance Score: 80%
+
+CURRENT TREATMENT:
+Chemotherapy: AC-T protocol
+Cycle 4 of 8 completed
+Next appointment: Oncology follow-up in 3 weeks
+
+CLINICAL NOTES:
+Patient tolerating treatment well. Mild fatigue and nausea managed.
+Discussing surgical options post-chemotherapy.
+Consider clinical trial enrollment for targeted therapy.

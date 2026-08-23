@@ -1,0 +1,24 @@
+MEDICAL REPORT
+Patient: Jane Smith
+Age: 45 years
+Gender: Female
+Date: 2024-01-15
+
+DIAGNOSIS:
+Primary: Invasive Ductal Carcinoma, Breast (Stage IIA)
+
+BIOMARKERS:
+- Estrogen Receptor (ER): Positive (95%)
+- Progesterone Receptor (PR): Positive (85%)
+- HER2: Negative
+
+LABORATORY RESULTS:
+- Hemoglobin: 13.8 g/dL
+- CA 15-3: 35 U/mL (Elevated)
+
+PERFORMANCE STATUS:
+ECOG: 0
+Karnofsky: 100%
+
+MEDICATIONS:
+- Tamoxifen 20mg daily

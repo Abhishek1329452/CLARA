@@ -1,0 +1,93 @@
+[
+  {
+    "id": "c634fdd8-e316-44b6-a3eb-066c295de56c",
+    "nct_id": "NCT12345678",
+    "title": "Phase 2 Study of Immunotherapy in Advanced Cancer",
+    "official_title": "A Phase 2, Open-Label Study of Pembrolizumab in Patients with Advanced Solid Tumors",
+    "brief_summary": "This study evaluates pembrolizumab in patients with advanced cancer who have failed standard therapy.",
+    "detailed_description": "This is a phase 2, open-label, single-arm study designed to evaluate the safety and efficacy of pembrolizumab in patients with advanced solid tumors who have progressed on standard therapy. The primary endpoint is overall response rate as assessed by RECIST 1.1 criteria. Secondary endpoints include progression-free survival, overall survival, and safety profile.",
+    "status": "RECRUITING",
+    "phase": "Phase 2",
+    "enrollment": 150,
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-01-15",
+    "completion_date": "2026-12-31",
+    "sponsor": "Memorial Sloan Kettering Cancer Center",
+    "conditions": ["Cancer", "Advanced Cancer", "Solid Tumors", "Carcinoma", "Neoplasms"],
+    "keywords": ["immunotherapy", "cancer", "pembrolizumab", "PD-1", "checkpoint inhibitor"],
+    "eligibility_criteria": "Inclusion Criteria: Age 18 years or older; Histologically confirmed advanced solid tumor; ECOG performance status 0-1; Adequate organ function; Life expectancy greater than 12 weeks. Exclusion Criteria: Prior immunotherapy treatment; Active autoimmune disease; Pregnancy or nursing; Active infection requiring systemic therapy.",
+    "url": "https://clinicaltrials.gov/study/NCT12345678",
+    "locations": [
+      {
+        "facility": "Memorial Sloan Kettering Cancer Center",
+        "city": "New York",
+        "state": "NY",
+        "country": "United States",
+        "status": "RECRUITING"
+      },
+      {
+        "facility": "MD Anderson Cancer Center",
+        "city": "Houston",
+        "state": "TX",
+        "country": "United States",
+        "status": "RECRUITING"
+      }
+    ]
+  },
+  {
+    "id": "b524eed7-d205-33a5-92bc-155c294de45b",
+    "nct_id": "NCT87654321",
+    "title": "CAR-T Cell Therapy for Relapsed Lymphoma",
+    "official_title": "Phase 1/2 Study of CD19-Directed CAR-T Cell Therapy in Relapsed/Refractory B-Cell Lymphoma",
+    "brief_summary": "This study evaluates CAR-T cell therapy in lymphoma patients who have relapsed or become refractory to standard treatments.",
+    "detailed_description": "This is a phase 1/2 study of autologous CD19-directed chimeric antigen receptor T-cell (CAR-T) therapy in patients with relapsed or refractory B-cell lymphoma. The study will evaluate safety, efficacy, and optimal dosing of CAR-T cells.",
+    "status": "RECRUITING",
+    "phase": "Phase 1/Phase 2",
+    "enrollment": 100,
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-03-01",
+    "completion_date": "2027-03-01",
+    "sponsor": "Fred Hutchinson Cancer Research Center",
+    "conditions": ["Lymphoma", "B-Cell Lymphoma", "Non-Hodgkin Lymphoma", "Relapsed Lymphoma", "Refractory Lymphoma"],
+    "keywords": ["CAR-T", "lymphoma", "immunotherapy", "cell therapy", "CD19", "B-cell"],
+    "eligibility_criteria": "Inclusion Criteria: Age 18-70 years; Relapsed/refractory B-cell lymphoma; Adequate organ function; ECOG performance status 0-2. Exclusion Criteria: Active infection; Prior CAR-T therapy; Severe cardiac dysfunction; CNS involvement.",
+    "url": "https://clinicaltrials.gov/study/NCT87654321",
+    "locations": [
+      {
+        "facility": "Fred Hutchinson Cancer Research Center",
+        "city": "Seattle",
+        "state": "WA",
+        "country": "United States",
+        "status": "RECRUITING"
+      }
+    ]
+  },
+  {
+    "id": "a413dcc6-c094-22b4-81ab-044b183cd34a",
+    "nct_id": "NCT11223344",
+    "title": "Breast Cancer Prevention Study",
+    "official_title": "Randomized, Double-Blind, Placebo-Controlled Trial of Tamoxifen vs Placebo for Breast Cancer Prevention in High-Risk Women",
+    "brief_summary": "Prevention study evaluating tamoxifen for reducing breast cancer risk in high-risk women.",
+    "detailed_description": "This is a randomized, double-blind, placebo-controlled trial evaluating tamoxifen for breast cancer prevention in women at high risk for developing breast cancer based on family history, genetic mutations, or prior high-risk lesions.",
+    "status": "RECRUITING",
+    "phase": "Phase 3",
+    "enrollment": 2000,
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-02-01",
+    "completion_date": "2034-02-01",
+    "sponsor": "Johns Hopkins University",
+    "conditions": ["Breast Cancer", "Prevention", "High Risk", "BRCA1", "BRCA2"],
+    "keywords": ["prevention", "breast cancer", "tamoxifen", "high risk", "BRCA"],
+    "eligibility_criteria": "Inclusion Criteria: Women age 35-70; High risk for breast cancer (Gail model >1.67% or BRCA mutation); No history of invasive cancer; Willing to undergo regular screening. Exclusion Criteria: Prior breast cancer; Current use of hormones; Pregnancy; History of blood clots.",
+    "url": "https://clinicaltrials.gov/study/NCT11223344",
+    "locations": [
+      {
+        "facility": "Johns Hopkins Sidney Kimmel Cancer Center",
+        "city": "Baltimore",
+        "state": "MD",
+        "country": "United States",
+        "status": "RECRUITING"
+      }
+    ]
+  }
+]

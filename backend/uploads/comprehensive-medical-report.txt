@@ -1,0 +1,96 @@
+
+COMPREHENSIVE MEDICAL REPORT
+============================
+
+PATIENT INFORMATION:
+Patient ID: CLARA-001
+Name: Maria Rodriguez
+Age: 52
+Gender: Female
+DOB: 08/12/1971
+Medical Record Number: MR-2024-15847
+
+PRIMARY DIAGNOSIS:
+Invasive Ductal Carcinoma of the Right Breast
+Stage IIIB (T3N2M0)
+Grade 2/3
+
+PATHOLOGY REPORT:
+Date: March 15, 2024
+Tumor Size: 4.8 cm
+Histologic Type: Invasive Ductal Carcinoma
+Margins: Clear (>2mm)
+Lymphovascular Invasion: Present
+Perineural Invasion: Absent
+
+IMMUNOHISTOCHEMISTRY RESULTS:
+Estrogen Receptor (ER): Positive (90% nuclear staining)
+Progesterone Receptor (PR): Positive (75% nuclear staining)
+HER2/neu: Negative (Score 1+)
+Ki-67 Proliferation Index: 35% (High)
+
+MOLECULAR TESTING:
+BRCA1/BRCA2: Negative
+PIK3CA Mutation: c.3140A>G (E1047G) - DETECTED
+TP53 Mutation: Wild type
+CDH1: Normal
+
+LABORATORY VALUES:
+Complete Blood Count:
+- Hemoglobin: 10.2 g/dL (Low) [Normal: 12.0-15.5]
+- Hematocrit: 31.5% (Low) [Normal: 36-44%]
+- White Blood Cell Count: 7,200/μL [Normal: 4,500-11,000]
+- Platelet Count: 425,000/μL (High) [Normal: 150,000-450,000]
+
+Tumor Markers:
+- CEA: 8.5 ng/mL (Elevated) [Normal: <3.0]
+- CA 15-3: 65 U/mL (Elevated) [Normal: <30]
+- CA 27.29: 42 U/mL (Elevated) [Normal: <38]
+
+Metabolic Panel:
+- Creatinine: 0.9 mg/dL [Normal: 0.6-1.2]
+- ALT: 28 U/L [Normal: 7-56]
+- AST: 24 U/L [Normal: 10-40]
+- Total Bilirubin: 0.8 mg/dL [Normal: 0.2-1.2]
+
+PERFORMANCE STATUS:
+ECOG Performance Status: 1
+Karnofsky Performance Score: 80%
+
+CURRENT TREATMENT PLAN:
+Neoadjuvant Chemotherapy:
+- Regimen: AC-T (Adriamycin/Cyclophosphamide followed by Taxol)
+- Current Cycle: 3 of 8 completed
+- Response: Partial response (30% tumor size reduction)
+- Toxicities: Grade 2 fatigue, Grade 1 neuropathy
+
+Planned Surgery:
+- Modified Radical Mastectomy scheduled post-chemotherapy
+- Sentinel lymph node biopsy vs. axillary lymph node dissection
+
+MEDICAL HISTORY:
+- Hypertension (controlled with Lisinopril)
+- Type 2 Diabetes Mellitus (controlled with Metformin)
+- No family history of breast/ovarian cancer
+
+CURRENT MEDICATIONS:
+1. Doxorubicin (Adriamycin) 60 mg/m² IV q3weeks
+2. Cyclophosphamide 600 mg/m² IV q3weeks
+3. Lisinopril 10mg daily
+4. Metformin 500mg twice daily
+5. Ondansetron 8mg as needed for nausea
+6. Filgrastim 300mcg subcutaneous as needed
+
+CLINICAL NOTES:
+Patient is responding well to current chemotherapy regimen. Considering
+clinical trial enrollment for targeted therapy options given PIK3CA mutation.
+Patient interested in participating in research studies.
+
+Next Appointments:
+- Oncology follow-up: March 28, 2024
+- Imaging (CT chest/abdomen/pelvis): April 5, 2024
+- Surgical consultation: April 12, 2024
+
+PHYSICIAN: Dr. Sarah Chen, MD
+Department: Medical Oncology
+Date: March 20, 2024

@@ -1,0 +1,39 @@
+COMPREHENSIVE MEDICAL REPORT
+Patient: Jane Smith
+Age: 45 years
+Gender: Female
+Date: 2024-01-15
+
+DIAGNOSIS:
+Primary: Invasive Ductal Carcinoma, Breast (Stage IIA)
+Histology: Invasive ductal carcinoma
+Grade: 2
+
+BIOMARKERS:
+- Estrogen Receptor (ER): Positive (95%)
+- Progesterone Receptor (PR): Positive (85%)
+- HER2: Negative (IHC 1+)
+- Ki-67: 18%
+
+LABORATORY RESULTS:
+- Hemoglobin: 13.8 g/dL
+- White Blood Cell Count: 6,800/μL
+- Creatinine: 0.9 mg/dL
+- CA 15-3: 35 U/mL (Elevated)
+- CEA: 2.8 ng/mL
+
+PERFORMANCE STATUS:
+ECOG: 0 (Fully active)
+Karnofsky: 100%
+
+CURRENT MEDICATIONS:
+- Tamoxifen 20mg daily
+- Lisinopril 10mg daily
+- Multivitamin daily
+
+TREATMENT HISTORY:
+- Lumpectomy performed 2023-12-10
+- Adjuvant chemotherapy completed
+- Radiation therapy completed
+
+The patient is an excellent candidate for clinical trial participation given good performance status and hormone receptor positive disease.
