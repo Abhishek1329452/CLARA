@@ -44,7 +44,6 @@ function App() {
           {clerkPubKey ? (
             <ClerkProvider
               publishableKey={clerkPubKey}
-              afterSignOutUrl="/"
             >
               <QueryClientProvider client={queryClient}>
                 <Router>

@@ -129,9 +129,8 @@ function AuthSection() {
       <SignInButton
         mode="modal"
         afterSignInUrl="/select-role"
-        beforeSignIn={handleLoginFlow}
       >
-        <button className="px-4 py-2 border border-primary-600 text-primary-600 hover:bg-primary-50 dark:hover:bg-primary-900/20 rounded-lg font-medium transition-colors duration-200 shadow-sm">
+        <button onClick={handleLoginFlow} className="px-4 py-2 border border-primary-600 text-primary-600 hover:bg-primary-50 dark:hover:bg-primary-900/20 rounded-lg font-medium transition-colors duration-200 shadow-sm">
           Login
         </button>
       </SignInButton>
@@ -140,9 +139,8 @@ function AuthSection() {
       <SignUpButton
         mode="modal"
         afterSignUpUrl="/select-role"
-        beforeSignUp={handleSignUpFlow}
       >
-        <button className="px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-medium transition-colors duration-200 shadow-sm">
+        <button onClick={handleSignUpFlow} className="px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-medium transition-colors duration-200 shadow-sm">
           Sign Up
         </button>
       </SignUpButton>

@@ -33,7 +33,7 @@ export default function TrialsPage() {
   useEffect(() => {
     if (fromPatients) {
       // Auto-focus search when coming from patients page
-      document.querySelector('input[type="text"]')?.focus();
+      document.querySelector<HTMLInputElement>('input[type="text"]')?.focus();
     }
   }, [fromPatients]);
 
